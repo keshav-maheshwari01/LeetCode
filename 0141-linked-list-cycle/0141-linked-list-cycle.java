@@ -16,7 +16,7 @@ public class Solution {
         ListNode dummy = head ; 
 
 
-        while( current!=null && current.next!=null&&dummy.next!=null && dummy.next.next!=null    ){
+        while( dummy!=null && dummy.next!=null   ){
             current = current.next ; 
             dummy = dummy.next.next ; 
             if(current== dummy){
